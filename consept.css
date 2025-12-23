@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+.concept-container {
+    text-align: center;
+}
+
+.kodawari-box {
+    margin-bottom: 100px; 
+}
+
+.kodawari-number {
+    font-size: 40px;
+    color: #ccc;
+    display: block;
+}
+
+.kodawari-title {
+    font-size: 24px;
+    color: #8C0000;
+    margin: 10px 0;
+}
+
+.kodawari-subtitle {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 20px;
+}

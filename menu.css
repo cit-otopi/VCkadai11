@@ -1,0 +1,16 @@
+@charset "utf-8";
+
+.cakes {
+    padding: 20px;
+    text-align: center;
+}
+
+.cakes img {
+    width: 70%;
+    height: auto;
+    display: block; 
+    margin: 0 auto; 
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
